@@ -2,6 +2,16 @@
 
 ## 最新版本
 
-- [v0.1.39 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.39/huawei-music-car_v0.1.39.apk)（versionCode 46）
+- [v0.1.40 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.40/huawei-music-car_v0.1.40.apk)（versionCode 47）
+
+### 本次更新
+
+- 修复设置页顶部大片空白、切回应用底部播放器变矮
+- 设置页去掉底部说明与功能详细描述；关于区、底部播放器、队列三点菜单对齐离线模式
+- 首页底部播放器支持左右滑动切歌，去掉底部中央旋转 CD
+- 横屏播放队列抽屉覆盖全屏播放页，菜单改为底部/右侧滑出面板
+- 通知栏支持右滑删除并暂停播放
+- 隐藏歌曲/队列/歌单/首页/通知中的网易云、QQ 等音源标签
+- 多源模式版本更新下载对齐离线模式（公共下载目录、进度弹窗、自动安装、权限引导）
 
 > 安装包统一通过 [Releases](../../releases) 下载，本仓库代码区仅保留本说明文件。
