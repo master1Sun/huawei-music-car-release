@@ -2,6 +2,6 @@
 
 ## 最新版本
 
-- [v0.1.25 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.25/huawei-music-car_v0.1.25.apk)（versionCode 32）
+- [v0.1.26 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.26/huawei-music-car_v0.1.26.apk)（versionCode 33）
 
 > 安装包统一通过 [Releases](../../releases) 下载，本仓库代码区仅保留本说明文件。
