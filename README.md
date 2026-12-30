@@ -2,14 +2,12 @@
 
 ## 最新版本
 
-- [v0.1.58 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.58/kule-music_v0.1.58.apk)（versionCode 66）
+- [v0.1.61 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.61/kule-music_v0.1.61.apk)（versionCode 69）
 
 ### 本次更新
 
-- 华为音乐发现页改为网易云音乐同款：红心 Radio 红卡贴左、每日推荐圆形卡片、歌单推荐三列封面网格，去掉更多与标签
-- 华为音乐播放器新增评论入口与评论数量角标，支持最新 / 最热排序、评论时间与楼中楼回复
-- 本地音乐播放器同样新增评论入口与评论数量角标，本地歌曲也能看评论
-- 播放器评论页按歌名 + 歌手自动匹配网易云评论
-- 运行模式切换去掉华为音乐口令，可直接确认切换
+- 修复华为音乐横屏左侧留声机左右滑动切歌方向：左滑下一曲、右滑上一曲
+- 华为音乐、网易云音乐、本地音乐、洛雪音乐横屏播放页隐藏评论入口与评论数量，评论仅在竖屏播放页显示
+- 横屏歌词显示保持正常
 
 > 安装包统一通过 [Releases](../../releases) 下载，本仓库代码区仅保留本说明文件。
