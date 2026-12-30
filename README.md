@@ -2,11 +2,14 @@
 
 ## 最新版本
 
-- [v0.1.62 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.62/kule-music_v0.1.62.apk)（versionCode 70）
+- [v0.1.63 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.63/kule-music_v0.1.63.apk)（versionCode 71）
 
 ### 本次更新
 
-- 华为音乐、网易云音乐、本地音乐、洛雪音乐横屏主界面加入本地模式同款音符跳动动画
-- 修复横屏切换运行模式弹窗内容过多时显示不全、无法确认的问题：内容可滚动并显示滚动条，底部取消/切换按钮固定可见
+- 修复网易云音乐收藏接口返回 405 的问题，改用歌曲收藏接口并支持 eapi 回退
+- 四个模块通知栏播放器统一接入系统媒体播控，进度条支持拖动跳转，通知栏上一首/下一首/暂停按钮点击更稳定
+- 网易云音乐发现页个性化推荐与歌单推荐去重，顶部圆形卡片只保留红心、每日推荐及个性化主题推荐
+- 华为音乐横屏歌单推荐移除“换一换”和“更多”按钮
+- 华为音乐横屏歌单推荐移除“换一换”和“更多”按钮
 
 > 安装包统一通过 [Releases](../../releases) 下载，本仓库代码区仅保留本说明文件。
