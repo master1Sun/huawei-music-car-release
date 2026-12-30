@@ -2,10 +2,14 @@
 
 ## 最新版本
 
-- [v0.1.48 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.48/kule-music_v0.1.48.apk)（versionCode 55）
+- [v0.1.48 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.48/kule-music_v0.1.48.apk)（versionCode 56）
 
 ### 本次更新
 
+- 新增独立运行模式「网易云音乐」，界面与交互复刻华为音乐在线模式（发现、搜索、我的、设置、播放页动画与横屏播放页）
+- 支持网易云账号扫码登录与手机号密码登录，登录后同步会员、收藏、歌单与最近播放
+- 接入网易云曲库：真实搜索、歌词、歌单、收藏、播放地址解析（按音质映射标准/较高/无损/Hi-Res）
+- 设置 → 运行模式新增「网易云音乐」，可在离线音乐 / 华为音乐 / 洛雪音乐 / 网易云音乐之间直接切换
 - 应用名称与安装包名称更名为「酷乐音乐」
 - 洛雪音乐已完整缓存的歌曲不再检测音源，播放队列和其他页面直接从本地缓存播放
 - 洛雪音乐横屏右侧区域整体上移
