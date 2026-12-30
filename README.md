@@ -2,7 +2,7 @@
 
 ## 最新版本
 
-- [v0.1.48 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.48/酷乐音乐_v0.1.48.apk)（versionCode 55）
+- [v0.1.48 正式版 APK](https://github.com/master1Sun/huawei-music-car-release/releases/download/v0.1.48/kule-music_v0.1.48.apk)（versionCode 55）
 
 ### 本次更新
 
